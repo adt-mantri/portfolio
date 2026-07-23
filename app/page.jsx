@@ -14,6 +14,7 @@ export default function Page() {
           <div className="nav-links">
             <a href="#about">About</a>
             <a href="#work">Work</a>
+            <a href="#art">Art</a>
             <a href="#stack">Stack</a>
             <a href="#beyond">Beyond</a>
             <a href="#track">Trajectory</a>
@@ -122,11 +123,41 @@ export default function Page() {
           </div>
         </section>
 
+        <section id="art" className="art reveal" aria-labelledby="art-heading">
+          <div className="wrap">
+            <div className="sec-head"><h2 id="art-heading">Art practice</h2><span className="idx">FIG. C</span></div>
+            <div className="art-intro">
+              <p>
+                A small, evolving archive for sketches, generative pieces, and experiments outside
+                the product work. New pieces will live here as the collection grows.
+              </p>
+              <span className="eyebrow">Studio archive / coming into view</span>
+            </div>
+            <div className="art-grid" aria-label="Artwork collection placeholder">
+              <article className="art-card art-card-featured">
+                <span className="art-card-index">01 / Featured piece</span>
+                <div className="art-card-placeholder art-field" aria-hidden="true"><span /></div>
+                <div className="art-card-caption"><h3>Next piece</h3><p>Generative art, sketch, or mixed media</p></div>
+              </article>
+              <article className="art-card">
+                <span className="art-card-index">02 / Archive</span>
+                <div className="art-card-placeholder art-lines" aria-hidden="true"><span /><span /><span /></div>
+                <div className="art-card-caption"><h3>In progress</h3><p>Reserved for a future study</p></div>
+              </article>
+              <article className="art-card">
+                <span className="art-card-index">03 / Archive</span>
+                <div className="art-card-placeholder art-dots" aria-hidden="true"><span /><span /><span /><span /><span /></div>
+                <div className="art-card-caption"><h3>In progress</h3><p>Reserved for a future study</p></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <BeyondCode />
 
         <section id="stack" className="reveal">
           <div className="wrap">
-            <div className="sec-head"><h2>Stack</h2><span className="idx">FIG. D</span></div>
+            <div className="sec-head"><h2>Stack</h2><span className="idx">FIG. E</span></div>
             <div className="stack">
               <div className="grp"><h4>Frontend</h4><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>HTML5 &amp; CSS3</li><li>Canvas / SVG</li></ul></div>
               <div className="grp"><h4>Backend</h4><ul><li>Node.js</li><li>NestJS</li><li>Python</li><li>PHP</li><li>REST APIs</li></ul></div>
@@ -139,7 +170,7 @@ export default function Page() {
 
         <section id="track" className="reveal">
           <div className="wrap">
-            <div className="sec-head"><h2>Trajectory</h2><span className="idx">FIG. E</span></div>
+            <div className="sec-head"><h2>Trajectory</h2><span className="idx">FIG. F</span></div>
             <div className="track">
               <div className="stop now">
                 <div className="yr">2024 — PRESENT</div>
@@ -167,7 +198,7 @@ export default function Page() {
 
         <section id="contact" className="contact reveal">
           <div className="wrap">
-            <div className="eyebrow" style={{ marginBottom: "22px" }}>FIG. F — Let&apos;s build something</div>
+            <div className="eyebrow" style={{ marginBottom: "22px" }}>FIG. G — Let&apos;s build something</div>
             <h2><a href="mailto:aditimantri0912@gmail.com">Say hello →</a></h2>
             <div className="links">
               <a href="mailto:aditimantri0912@gmail.com">aditimantri0912@gmail.com</a>

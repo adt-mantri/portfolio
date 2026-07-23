@@ -65,7 +65,7 @@ export default function BeyondCode() {
       <div className="wrap">
         <div className="sec-head">
           <h2 id="beyond-heading">Beyond code</h2>
-          <span className="idx">FIG. C</span>
+          <span className="idx">FIG. D</span>
         </div>
         <p className="beyond-intro">
           The quiet habits that keep my creative and analytical sides in conversation.

@@ -135,10 +135,9 @@ export default function Hero() {
         </div>
         <div className="hero-content">
           <div>
-            <h1>Art <span className="amp">meets</span><br />engineer.</h1>
+            <h1>Engineering <span className="amp">with</span><br />Curiosity.</h1>
             <p className="tagline">
-              I build at the seam where <em>craft</em> and <em>code</em> overlap — full-stack
-              systems, secure by design, and interfaces drawn by algorithm.
+              Building software, exploring ideas, and finding <em>creativity</em> beyond code.
             </p>
           </div>
           <div className="profile-mark" role="img" aria-label="Professional headshot placeholder for Aditi Mantri">
