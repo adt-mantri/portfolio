@@ -1,5 +1,6 @@
 import Hero from "../components/Hero";
 import ScrollEffects from "../components/ScrollEffects";
+import BeyondCode from "../components/BeyondCode";
 
 export default function Page() {
   return (
@@ -14,6 +15,7 @@ export default function Page() {
             <a href="#about">About</a>
             <a href="#work">Work</a>
             <a href="#stack">Stack</a>
+            <a href="#beyond">Beyond</a>
             <a href="#track">Trajectory</a>
             <a href="#contact">Contact</a>
           </div>
@@ -120,9 +122,11 @@ export default function Page() {
           </div>
         </section>
 
+        <BeyondCode />
+
         <section id="stack" className="reveal">
           <div className="wrap">
-            <div className="sec-head"><h2>Stack</h2><span className="idx">FIG. C</span></div>
+            <div className="sec-head"><h2>Stack</h2><span className="idx">FIG. D</span></div>
             <div className="stack">
               <div className="grp"><h4>Frontend</h4><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>HTML5 &amp; CSS3</li><li>Canvas / SVG</li></ul></div>
               <div className="grp"><h4>Backend</h4><ul><li>Node.js</li><li>NestJS</li><li>Python</li><li>PHP</li><li>REST APIs</li></ul></div>
@@ -135,7 +139,7 @@ export default function Page() {
 
         <section id="track" className="reveal">
           <div className="wrap">
-            <div className="sec-head"><h2>Trajectory</h2><span className="idx">FIG. D</span></div>
+            <div className="sec-head"><h2>Trajectory</h2><span className="idx">FIG. E</span></div>
             <div className="track">
               <div className="stop now">
                 <div className="yr">2024 — PRESENT</div>
@@ -163,12 +167,11 @@ export default function Page() {
 
         <section id="contact" className="contact reveal">
           <div className="wrap">
-            <div className="eyebrow" style={{ marginBottom: "22px" }}>FIG. E — Let&apos;s build something</div>
+            <div className="eyebrow" style={{ marginBottom: "22px" }}>FIG. F — Let&apos;s build something</div>
             <h2><a href="mailto:aditimantri0912@gmail.com">Say hello →</a></h2>
             <div className="links">
               <a href="mailto:aditimantri0912@gmail.com">aditimantri0912@gmail.com</a>
               <a href="https://linkedin.com/in/aditimantri95" target="_blank" rel="noopener noreferrer">linkedin.com/in/aditimantri95</a>
-              <a href="tel:+15715852226">+1 (571) 585-2226</a>
             </div>
           </div>
         </section>

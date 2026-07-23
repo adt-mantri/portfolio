@@ -48,12 +48,14 @@ app/
 components/
   Hero.jsx        # 'use client' — the generative canvas + redraw
   ScrollEffects.jsx  # 'use client' — nav shadow + scroll reveal
+  BeyondCode.tsx  # typed reading, interests, and "Currently" dashboard
 ```
 
 ## Customize
 
 - **Content** — edit `app/page.jsx` (projects, timeline, links) and the About
-  copy. Contact links are in the `#contact` section.
+  copy. The personal cards and current-focus list live in `components/BeyondCode.tsx`.
+  Contact links are in the `#contact` section.
 - **Colors** — the design tokens live at the top of `app/globals.css`
   (`--paper`, `--ink`, `--blue`, `--pink`). Change the two accent inks to
   re-skin the whole page.

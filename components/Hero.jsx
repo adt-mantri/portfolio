@@ -128,16 +128,27 @@ export default function Hero() {
       <div className="wrap">
         <div className="hero-eyebrow eyebrow">
           <span>Software Engineer</span><span className="dot" />
-          <span>Full-stack · Security</span><span className="dot" />
+          <span>Full-stack Developer</span><span className="dot" />
+          <span>Cybersecurity Graduate</span><span className="dot" />
+          <span>AI Enthusiast</span><span className="dot" />
           <span>Dallas, TX</span>
         </div>
-        <h1>Art <span className="amp">meets</span><br />engineer.</h1>
-        <p className="tagline">
-          I build at the seam where <em>craft</em> and <em>code</em> overlap — full-stack
-          systems, secure by design, and interfaces drawn by algorithm.
-        </p>
+        <div className="hero-content">
+          <div>
+            <h1>Art <span className="amp">meets</span><br />engineer.</h1>
+            <p className="tagline">
+              I build at the seam where <em>craft</em> and <em>code</em> overlap — full-stack
+              systems, secure by design, and interfaces drawn by algorithm.
+            </p>
+          </div>
+          <div className="profile-mark" role="img" aria-label="Professional headshot placeholder for Aditi Mantri">
+            <span className="profile-ring" aria-hidden="true" />
+            <span className="profile-initials">AM</span>
+            <span className="profile-caption">Aditi Mantri</span>
+          </div>
+        </div>
         <div className="hero-cta">
-          <a className="btn" href="#work">See the work</a>
+          <a className="btn" href="#work">View selected work <span aria-hidden="true">→</span></a>
           <button
             className="btn ghost"
             type="button"
