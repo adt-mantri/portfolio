@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 /* ---- pure helpers (seeded PRNG + value noise) ---- */
@@ -140,9 +141,16 @@ export default function Hero() {
               Building software, exploring ideas, and finding <em>creativity</em> beyond code.
             </p>
           </div>
-          <div className="profile-mark" role="img" aria-label="Professional headshot placeholder for Aditi Mantri">
+          <div className="profile-mark">
+            <Image
+              className="profile-image"
+              src="/aditi-mantri-profile.png"
+              alt="Portrait of Aditi Mantri"
+              fill
+              priority
+              sizes="(max-width: 760px) 132px, (max-width: 1180px) 15vw, 190px"
+            />
             <span className="profile-ring" aria-hidden="true" />
-            <span className="profile-initials">AM</span>
             <span className="profile-caption">Aditi Mantri</span>
           </div>
         </div>
